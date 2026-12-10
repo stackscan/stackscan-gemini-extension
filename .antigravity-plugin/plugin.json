@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "stackscan",
+  "displayName": "StackScan",
+  "version": "1.0.0",
+  "description": "Look up what any website is built with and who runs it: technologies, tools dropped since 1996, company size and revenue, hosting and email security.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "What is allbirds.com built with?",
+    "Who runs cnn.com and how big is the company?",
+    "Which email provider and DMARC policy does figma.com use?"
+  ],
+  "author": {
+    "name": "StackScan Pte Ltd",
+    "email": "hello@stackscan.com",
+    "url": "https://www.stackscan.com"
+  },
+  "homepage": "https://www.stackscan.com/mcp",
+  "repository": "https://github.com/stackscan/stackscan-gemini-extension",
+  "license": "MIT",
+  "keywords": ["tech-stack", "technographics", "website-lookup", "company-data", "sales-research", "mcp"]
+}

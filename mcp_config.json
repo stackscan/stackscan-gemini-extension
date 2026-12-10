@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "stackscan": {
+      "url": "https://mcp.stackscan.com/mcp"
+    }
+  }
+}
