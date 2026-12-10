@@ -1,0 +1,11 @@
+{
+  "name": "stackscan",
+  "version": "1.0.0",
+  "description": "What any website is built with and who runs it: technologies, dropped tools since 1996, company and hosting. 200 free lookups a month.",
+  "mcpServers": {
+    "stackscan": {
+      "httpUrl": "https://mcp.stackscan.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
